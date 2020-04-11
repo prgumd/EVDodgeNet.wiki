@@ -5,10 +5,6 @@
 # Download
 Download the dataset from [here](https://drive.google.com/open?id=1pJSVXtRlTU4_b-I8oakoZtl1ChcG0OiQ).
 
-# TODO
-- Release Individual Object Masks by 25 April 2020.
-- Release Camera Poses by 25 April 2020.
-- Release Optical Flow by 25 April 2020. 
 
 # Dataset Structure
 The dataset has the following folder structure.
