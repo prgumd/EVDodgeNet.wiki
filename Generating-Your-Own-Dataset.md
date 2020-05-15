@@ -39,6 +39,7 @@ cd $PATH_to_ROS_WS/src
 ```sh
 sudo apt-get install blender
 ```
+*(Works with Blender `2.71` to `2.79` only)*
 
 ## Install Python3
 ```sh
