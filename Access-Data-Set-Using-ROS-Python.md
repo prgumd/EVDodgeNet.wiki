@@ -1,6 +1,4 @@
-# Table of Contents:
-
-
+# Access Dataset using ROS/Python
 
 # Download
 Download the dataset from [here](https://drive.google.com/open?id=1pJSVXtRlTU4_b-I8oakoZtl1ChcG0OiQ).
@@ -42,7 +40,6 @@ MOD_Dataset
     ├── train_seq_room3_obj3.bag
     └── test_seq.bag
 ```
-
 
 - The images are in `.png` format and `images.txt` is a tab separated file with each row containing `time \t ImageName` information.
 - `depthmaps.txt` has the same format as `images.txt`.

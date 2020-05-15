@@ -1,4 +1,4 @@
-# Generating Your Own Dataset via Blender:
+# Generating Your Own Dataset via Blender
 
 **Note**: This simulator setup is derived from the University of Zurich group. Source: [RPG Davis Simulator](https://github.com/uzh-rpg/rpg_davis_simulator)
 
@@ -111,5 +111,3 @@ rostopic echo -b $BAG_FILE\.bag -p /dvs/pose >> $BAG_FILE\/$BAG_FILE\_pose.csv
 - ``/dvs/pose``: groundtruth transformation ``T_w_cam`` (transforms points from camera frame to world frame)
 - ``/dvs/image_raw``: intensity image (grayscale, 8bits)
 - ``/dvs/depth_map``: depth map (32bits floating-point)
-
-**
