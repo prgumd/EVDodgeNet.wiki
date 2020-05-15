@@ -2,9 +2,9 @@
 
 ## Download Code
 - Download the code by running cloning this repository
-``
+```
 git clone https://github.com/prgumd/EVDodgeNet
-``
+```
 
 ## Dependencies
 You'll need the following dependencies to run our code.
