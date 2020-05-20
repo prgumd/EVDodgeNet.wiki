@@ -18,6 +18,9 @@ MOD_Dataset
 |   |   ├── depthmaps.txt
 |   |   ├── events.txt
 |   |   ├── calib.txt
+|   |   ├── camera_pose.txt
+|   |   ├── obj_pose.zip
+|   |   ├── obj_masks.zip
 |   |   └── depthmaps.zip
 |   ├── train_seq_room1_obj2
 |   |   └── Same structure as train_seq_room1_obj1
