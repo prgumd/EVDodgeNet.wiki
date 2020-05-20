@@ -49,3 +49,4 @@ MOD_Dataset
 - `events.txt` is a space separated file with each row containiny `time loc_x loc_y polarity`. 
 - `calib.txt` contains the camera calibration data as `fx fy cx cy k1 k2 r1 r2` (focal length in x, focal length in y, principle point in x, principle point in y, four rad-tan distrotion coefficients).
 - The Depthmaps are in `.exr` format and can be loaded using the [OpenEXR package](https://excamera.com/articles/26/doc/openexr.html).
+- Note - Object masks, Object poses and Camera poses are only available in Text_Image folder. 
