@@ -6,7 +6,3 @@ Table of Contents:
 - [Using the code for training/testing](RunningCode)
 
 
-# TODO
-- Release Individual Object Masks by 18 May 2020.
-- Release Camera Poses by 18 May 2020.
-- Release Optical Flow by 18 May 2020. 
